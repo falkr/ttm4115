@@ -1,22 +1,35 @@
+
 name: Build Supermark Site
+
 on: [push]
+
 jobs:
   Build-Supermark:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+
     steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.x'
+
       - name: Pip Installer
-        uses: BSFishy/pip-action@v1
+        uses: step-security/pip-action@v1
         with:
           packages: |
             supermark
-      - name: Checkout
-        uses: actions/checkout@v3
+
       - name: Install pandoc
         run: |
           $CONDA/bin/conda install pandoc=2.12
           ln -s $CONDA/bin/pandoc /usr/local/bin/pandoc
+
       - name: Run Supermark
         run: |
           supermark build --all --log
+
       - name: Push
         uses: actions-x/commit@v6

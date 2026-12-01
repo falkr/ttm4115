@@ -6,10 +6,10 @@ but most of the important decisions that affect the system's quality are done lo
 In this course, you will get some of the tools and experiences that will help you to become a better engineer and adopt a more realistic approach to systems development in team. 
 It's also fun, but we leave it up to you to decide.
 
-Welcome to the iteration in spring 2026!
+Welcome to the iteration in spring 2027! **The webpage is not yet fully adapted to the new issue, but you can already fill out the onboarding scheme. Also the schedule is aligned.**
 
 
-## Startup for 2026
+## Startup for 2027
 
 
 ### Step 1: Onboarding
@@ -20,7 +20,7 @@ We will use this for a faster startup and the creation of working teams.
 ---
 type: button
 text: "Fill out the Onboarding Form"
-url: https://forms.office.com/e/jApPBc1Sxu
+url: https://forms.cloud.microsoft/e/vchGkxxL28
 ---
 
 <!---
@@ -34,7 +34,7 @@ Read and work through the [preparation material for setting up the course](unit-
 
 ### Step 3: First Class Time
 
-Our first class time will be on **Monday, Jan. 12th 2026 at 14:15** in [Realfagbygget, Floor U1, room GL-RFB R2](https://link.mazemap.com/mA1mAmMk). 
+Our first class time will be on **Monday, Jan. 11th 2027 at 14:15** in [Realfagbygget, Floor U1, room GL-RFB R2](https://link.mazemap.com/mA1mAmMk). 
 The regular [schedule is here](schedule.html).
 
 

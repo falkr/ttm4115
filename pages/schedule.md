@@ -16,7 +16,7 @@ The first lecture in 2027 is on **Monday, Jan. 11th, 2027, at 14:15**.
 
 ---
 type: table
-file: tables/week-2026.mw
+file: tables/week-2027.mw
 class: weekplan table-sm table-bordered
 format: html
 ---

@@ -6,7 +6,7 @@ but most of the important decisions that affect the system's quality are done lo
 In this course, you will get some of the tools and experiences that will help you to become a better engineer and adopt a more realistic approach to systems development in team. 
 It's also fun, but we leave it up to you to decide.
 
-Welcome to the iteration in spring 2027! **The webpage is not yet fully adapted to the new issue, but you can already fill out the onboarding scheme. Also the schedule is aligned.**
+Welcome to the iteration in spring 2027! **The webpage is not yet fully adapted to the new issue, but you can already fill out the onboarding form. Also the schedule is already aligned to 2027.**
 
 
 ## Startup for 2027

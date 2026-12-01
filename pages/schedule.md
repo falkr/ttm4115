@@ -8,7 +8,7 @@ For each unit, we follow the same schedule:
 * We continue with the teamwork for that week.
 * On Tuesdays in the same week between 10:15 and 12:00, different things may happen:
   * You can meet your team independently on campus to finish the teamwork or work on the semester project.
-  * We have a question and answer class in [Hovedbygning Floor 3, room H3](https://link.mazemap.com/2P0vDub5)) (also digital via Forum and Teams).
+  * We have a question and answer class in [Hovedbygning Floor 3, room H3](https://link.mazemap.com/2P0vDub5) (also digital via Forum and Teams).
 
 
 

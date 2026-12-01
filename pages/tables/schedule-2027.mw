@@ -88,7 +88,7 @@
 | 10:15 - 12:00
 | <a href="https://link.mazemap.com/2P0vDub5">Hovedbygning H3</a>
 | 
-| <a href="project/deliveries-t1.html">Spec v.1</a>
+|
 |-
 | 7
 | Mon., 15. Feb 2027
@@ -102,7 +102,7 @@
 | 10:15 - 12:00
 | <a href="https://link.mazemap.com/2P0vDub5">Hovedbygning H3</a>
 | 
-|
+| <a href="project/deliveries-t1.html">Spec v.1</a>
 |-
 | 8
 | Mon., 22. Feb 2027
@@ -116,7 +116,7 @@
 | 10:15 - 12:00
 | <a href="https://link.mazemap.com/2P0vDub5">Hovedbygning H3</a>
 | 
-| <a href="project/deliveries-i1.html">Feedback to Spec v.1</a>
+|
 |-
 | 9
 | Mon., 1. Mar 2027
@@ -130,7 +130,7 @@
 | 10:15 - 12:00
 | <a href="https://link.mazemap.com/2P0vDub5">Hovedbygning H3</a>
 | 
-|
+| <a href="project/deliveries-i1.html">Feedback to Spec v.1</a>
 |-
 | 10
 | Mon., 8. Mar 2027
@@ -151,7 +151,7 @@
 | 14:15 - 18:00
 | -
 | no lectures
-| <a href="project/deliveries-t2.html">Spec v.2</a>
+|
 |-
 |
 | Tue., 16. Apr 2027
@@ -186,7 +186,7 @@
 | 10:15 - 12:00
 | -
 | no lectures
-|
+| <a href="project/deliveries-t2.html">Spec v.2</a>
 |-
 | 14
 | Mon., 5. Apr 2027
@@ -214,7 +214,7 @@
 | 10:15 - 12:00
 | <a href="https://link.mazemap.com/2P0vDub5">Hovedbygning H3</a>
 | 
-|
+| <a href="project/deliveries-i2.html">Feedback to Spec v.2</a>
 |-
 | 16
 | Mon., 19. Apr 2027
@@ -244,223 +244,31 @@
 | 
 |
 |-
-| 4
-| Mon., 19. Jan 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="unit-2-models/index.html">Unit 2</a>
-|
-|-
-|
-| Fri., 23. Jan 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-|
-|-
-| 5
-| Mon., 26. Jan 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="unit-3-stm/index.html">Unit 3</a>
-|
-|-
-|
-| Fri., 30. Jan 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-|
-|-
-| 6
-| Mon., 02. Feb 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="unit-4-req/index.html">Unit 4</a>
-|
-|-
-|
-| Fri., 06. Feb 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-|
-|-
-| 7
-| Mon., 09. Feb 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="unit-5-stmpy/index.html">Unit 5</a>
-|
-|-
-|
-| Fri., 13. Feb 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-| <a href="project/deliveries-t1.html">Spec v.1</a>
-|-
-| 8
-| Mon., 16. Feb 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="unit-6-agile/index.html">Unit 6</a>
-| 
-|-
-|
-| Fri., 20. Feb 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-| 
-|-
-| 9
-| Mon., 23. Feb 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="unit-7-comm/index.html">Unit 7</a>
-|
-|-
-|
-| Fri., 27. Feb 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-| <a href="project/deliveries-i1.html">Feedback to Spec v.1</a>
-|-
-| 10
-| Mon., 02. Mar 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="unit-8-sd/index.html">Unit 8</a>
-| 
-|-
-|
-| Fri., 06. Mar 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-| 
-|-
-| 11
-| Mon., 09. Mar 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="unit-9-comp/index.html">Unit 9</a>
-| 
-|-
-|
-| Fri., 13. Mar 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-| 
-|-
-| 12
-| Mon., 16. Mar 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="index.html">Unit</a>
-| <a href="project/deliveries-t2.html">Spec v.2</a>
-|-
-|
-| Fri., 20. Mar 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-| 
-|-
-| 13
-| Mon., 23. Mar 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="index.html">Unit</a>
-| 
-|-
-|
-| Fri., 27. Mar 2026
-| 10:15 - 12:00
-| -
-| no lectures
-| 
-|-
-| 14
-| Mon., 30. Mar 2026
-| 14:15 - 18:00
-| -
-| no lectures
-| <a href="project/deliveries-i2.html">Feedback to Spec v.2</a>
-|-
-|
-| Fri., 03. Apr 2026
-| 10:15 - 12:00
-| -
-| no lectures
-|
-|-
-| 15
-| Mon., 06. Apr 2026
-| 14:15 - 18:00
-| -
-| no lectures
-|
-|-
-|
-| Fri., 10. Apr 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-|
-|-
-| 16
-| Mon., 13. Apr 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="index.html">Unit</a>
-| 
-|-
-|
-| Fri., 17. Apr 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-|
-|-
-| 17
-| Mon., 20. Apr 2026
-| 14:15 - 18:00
-| <a href="https://link.mazemap.com/mUcoRZlv">Realfagbygget GL-RFB R2</a>
-| <a href="index.html">Unit</a>
-|
-|-
-|
-| Fri., 24. Apr 2026
-| 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
-| 
-|
-|-
 | 18
-| Mon., 27. Apr 2026
+| Mon., 03. May 2027
 | 14:15 - 18:00
 | -
 | no lectures
 |
 |-
 |
-| Fri., 01. May 2026
+| Tue., 04. May 2027
 | 10:15 - 12:00
-| <a href="https://link.mazemap.com/o1ZZRp3j">Kjelhuset GL-KH KJL1</a>
+| <a href="https://link.mazemap.com/2P0vDub5">Hovedbygning H3</a>
 | 
 |
 |-
 | 19 
-| Mon., 04. May 2026
+| Mon., 11. May 2027
 | -
 | -
 | 
 | <a href="project/deliveries-t3.html">Spec v.3, Code, Screencast</a>
 |-
 | 20 
-| Mon., 11. May 2026
+| Mon., 18. May 2027
 | -
+| -
+| 
+| <a href="project/deliveries-t3.html">Reflective Essay</a>
+|-

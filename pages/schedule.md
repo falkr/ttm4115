@@ -21,11 +21,11 @@ class: weekplan table-sm table-bordered
 format: html
 ---
 
-Here is the semester schedule for 2026. Note that this is a tentative plan that we may adjust during the semester.
+Here is the semester schedule for 2027. Note that this is a tentative plan that we may adjust during the semester.
 
 ---
 type: table
-file: tables/schedule-2026.mw
+file: tables/schedule-2027.mw
 class: table-sm table-bordered
 format: html
 ---

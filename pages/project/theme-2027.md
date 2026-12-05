@@ -13,7 +13,7 @@ Your team should create a system for handling the rental of private vehicles tha
 
 * **Smart ways to bring renters and owners of the vehicles together:** Above, we already named some possibilities but, maybe, you find a nice alternative. 
 
-* **Methods to support the technical aspects of the rental:** Here, one can think of physical meetings between the parties to hand over keys, or more automated ways to access a vehicle like an automatic door opener linked to the rental application. Also solutions for the process of refueling/loading the vehicles or handling accident situations could be interesting. 
+* **Methods to support the technical aspects of the rental:** Here, one can think of ways to access a vehicle like an automatic door opener linked to the rental application. Also solutions for the process of refueling/loading the vehicles or handling accident situations could be interesting. 
 
 * **Communication flow between owners and renters:** What kinds of connection between the owner and renter are useful to realize? For instance, it might be reasonable to allow owners to track their vehicles, but how can that be realized in a manner that preserves the renters' privacy?
 

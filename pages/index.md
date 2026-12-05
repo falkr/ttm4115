@@ -14,7 +14,7 @@ Welcome to the iteration in spring 2027! **The webpage is not yet fully adapted 
 
 ### Step 1: Onboarding
 
-Please fill out the onboarding scheme so we can register some more information about you.
+Please fill out the onboarding scheme until **Wednesday, January 6th, 2027**, so we can register some more information about you.
 We will use this for a faster startup and the creation of working teams.
 
 ---

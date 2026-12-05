@@ -23,7 +23,7 @@ Apart from being related to handling a marketplace for private vehicles, you hav
 
 * **Communication flow between owners and renters**: What kinds of connection between the owner and renter is useful? For instance, it might be possible that owners can track their vehicles, but can that be realized in a manner that preserves the renters' privacy?
 
-* **Protection of the environment**: Do you have any good idea how the system can be used to improve environmental factors like reducing the CO2 consumption? 
+* **Protection of the environment**: Do you have any good idea how the system can be used to improve environmental factors like reducing the CO<sub>2</sub> consumption? 
 
 We like to emphasize that the above features are **only examples** meant to illustrate the scope and possible direction of the project. You are encouraged to develop **your own ideas**, explore creative alternatives, and propose new features that align with your system concept or introduce novel features.  
 

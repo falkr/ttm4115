@@ -1,8 +1,8 @@
-## Theme for 2027: An Online Market Place for the Rental of Private Vehicles
+## Theme for 2027: An Online Marketplace for the Rental of Private Vehicles
 
 ---
 type: figure
-source: figures/drone.jpg
+source: figures/Peer-to-Peer-Vehicle-Sharing-Marketplace.png
 ---
 
 Drone-based package delivery is an emerging logistics solution designed to transport packages quickly and efficiently using autonomous or remotely controlled unmanned aerial vehicles (UAVs). This technology aims to reduce delivery time, traffic congestion, and environmental impact by leveraging aerial routes rather than traditional on the ground road networks. Equipped with sensors and smart routing algorithms, delivery drones can navigate complex environments, avoid obstacles, and land at designated delivery points. As the technology evolves, drone delivery systems are increasingly becoming a key feature of future urban and rural logistics infrastructures. 

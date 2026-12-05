@@ -1,4 +1,4 @@
-## Theme for 2026: Drone-Based Package Delivery
+## Theme for 2027: An Online Market Place for the Rental of Private Vehicles
 
 ---
 type: figure
@@ -36,5 +36,5 @@ We emphasize once again that the above features are **only examples** meant to i
 
 
 
-[Theme 2025](theme-2025.html)
+[Theme 2026](theme-2026.html)
 

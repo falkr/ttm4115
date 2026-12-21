@@ -2,4 +2,4 @@ input = "pages"
 output = "docs"
 
 [replacements]
-"year" = "2024"
+"year" = "2027"

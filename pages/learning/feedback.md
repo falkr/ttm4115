@@ -34,9 +34,17 @@ link: https://i.ntnu.no/wiki/-/wiki/English/Reference+groups+-+quality+assurance
 
 ---
 type: card/person
+name: Peter Herrmann
+email: herrmann@ntnu.no
+detail: Course responsible and teacher
+image: figures/persons/peter.jpg
+---
+
+---
+type: card/person
 name: Amir Taherkordi
 email: amirhost@ntnu.no
-detail: Course responsible and teacher
+detail: Teacher
 image: figures/persons/amir.jpg
 ---
 
@@ -50,18 +58,10 @@ image: figures/persons/sahanas.jpg
 
 ---
 type: card/person
-name: Haakon Kirksæter
-email: haakoki@stud.ntnu.no
+name: Per Henrik Mork Viken
+email: per.h.m.viken@ntnu.no
 detail: Learning assistant
-image: figures/persons/Haakon.jfif
----
-
----
-type: card/person
-name: Tobias Dubland Nilsen
-email: tobias.d.nilsen@ntnu.no
-detail: Learning assistant
-image: figures/persons/Tobias.jfif
+image: figures/persons/PerHenrik.jpg
 ---
 
 

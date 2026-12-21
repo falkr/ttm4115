@@ -22,47 +22,34 @@ Each year we select a theme for the semester project. There are two reasons for 
 The theme should guide what you are considering, but we don't want that all systems will work in the same way, focus on the same features and are too similar to each other. 
 
 
-
-
-## Theme for 2026: Drone-Based Package Delivery
+## Theme for 2027: An Online Marketplace for the Rental of Private Vehicles
 
 ---
 type: figure
-source: figures/drone.jpg
+source: figures/Peer-to-Peer-Vehicle-Sharing-Marketplace.png
 ---
 
-Drone-based package delivery is an emerging logistics solution designed to transport packages quickly and efficiently using autonomous or remotely controlled unmanned aerial vehicles (UAVs). This technology aims to reduce delivery time, traffic congestion, and environmental impact by leveraging aerial routes rather than traditional on the ground road networks. Equipped with sensors and smart routing algorithms, delivery drones can navigate complex environments, avoid obstacles, and land at designated delivery points. As the technology evolves, drone delivery systems are increasingly becoming a key feature of future urban and rural logistics infrastructures. 
+There are many ways to rent a vehicle. The possibilities range from using traditional car-rental companies to various sharing models for cars, bicycles, or e-scooters. Most organizations have their own fleets that are rented out. However, we are interested in peer-to-peer vehicle sharing, in which people can rent out their own private vehicle to other people, when they do not need it themselves. Some peer-to-peer vehicle sharing organizations exist (for example, Getaround) but they are not yet as common. This is different to the housing sector, in which organizations and companies like Airbnb, Inc. offer online marketplaces for renting out houses, flats, or rooms, when they are not used by their owners. It is well-known that private vehicles, particularly cars, demand significant space in the cities. This holds especially for vehicles that are rarely used by their owners so that they are mostly parked somewhere. An online marketplace for renting out private vehicles could be helpful to utilize them better, while the increased possibility for rentals might reduce the overall number of private vehicles existing.
 
-You should create a system for handling drones used in package delivery scenarios, that provides some interesting features for the use of drones. For that, you should program components for the drone and the apps. Depending on your ideas, you may also add more components. 
+From a technological point of view, a marketplace for private vehicles can be organized in various ways. For instance, shared e-scooters are often operated with the help of mobile phone apps, that allow their owners to localize free e-scooters in their vicinity, to unlock them, and to pay, while shared bicycles can be picked up at certain points using an access card.
 
-You will receive two Raspberry Pi computers, one of them with a [Sense HAT](https://www.raspberrypi.com/documentation/accessories/sense-hat.html). With these you could simulate for instance the control unit of a drone. 
+**Task:** Your team should create a system for handling the rental of private vehicles that provides some interesting features. To achieve this, you shall develop software for simulating vehicle functionality and implementing the online marketplace services. To enable asynchronous information exchange between vehicles, the marketplace, and users, you should use a publish-subscribe communication model like MQTT. For example, vehicles can publish events related to their availability, location, battery level, or lock status, while interested users can subscribe to relevant events and receive automatic updates. Otherwise, you are completely free to decide on which aspects of such a system you like to focus. For your inspiration, however, we added **some ideas for possible** new features that came to our minds: 
 
-**Scope of your project:** you may ask how many features a project should realize. This of course depends heavily on the complexity of the particular features you are aiming to implement. However, if you manage to realize three to four [use cases at the sea level](https://ttm4115.iik.ntnu.no/unit-4-req/preparation-1.html), preferably those that have some logical relationships with each other, it should be fine. Feel free to discuss the outline of the semester project on the discussion forum, we will refine the guidelines as we learn more together. 
+* **Smart ways to bring renters and owners of the vehicles together:** Above, we already named some possibilities but, maybe, you find a nice alternative. 
 
-Apart from being related to handling of drones, you have a lot of freedom. In the following, you will find **some ideas for possible** new features: 
+* **Methods to support the technical aspects of the rental:** Here, one can think of ways to access a vehicle like an automatic door opener linked to the rental application. Also solutions for the process of refueling/loading the vehicles or handling accident situations could be interesting.
 
- 
+* **Communication flow between owners and renters:** What kinds of connection between the owner and renter are useful to realize? For instance, it might be reasonable to allow owners to track their vehicles, but how can that be realized in a manner that preserves the renters' privacy?
 
-* **Real-time tracking and simulated telemetry**, showing drone position, speed, battery level, and estimated delivery time. 
+* **Protection of the environment:** Do you have any good idea how the system can be developed in order to improve environmental factors like reducing the CO<sub>2</sub> emission? 
 
-* **Fleet management and drone assignment logic**, where the system selects the best drone based on location, load capacity, and battery status. 
+You will receive two Raspberry Pi computers, one of them with a [Sense HAT](https://www.raspberrypi.com/documentation/accessories/sense-hat.html). With these you can, for instance, simulate functionality allowing a renter to unlock a vehicle. 
 
-* **Battery simulation and energy modeling**, including automated decisions for charging, landing in charging stations, or forced return. 
+**Scope of your project:** You may ask how many features a project should realize. Of course, this depends on the complexity of the particular features you are aiming to implement. However, if you manage to realize three to four [use cases at the sea level](https://ttm4115.iik.ntnu.no/unit-4-req/preparation-1.html), preferably those that have some logical relationships with each other, it should be fine. Feel free to discuss the outline of the semester project on the discussion forum, we will refine the guidelines as we learn more together. 
 
-* **Delivery prioritization rules**, where urgent or high-value deliveries override default standard route for delivery. 
+We like to emphasize again that the above-mentioned features are **only examples** meant to illustrate the scope and possible direction of the project. You are encouraged to develop **your own ideas**, explore creative alternatives, and propose new features that align with your system concept or introduce novel features. The only condition is that your solution should be related to handling a marketplace for private vehicles.
 
-* **User notifications and communication flow**, informing customers about each delivery stage (takeoff, flying & real-time location, issue detected, delivered, etc.).
-  
-* **Other interesting features...?**
-
-**Note on the drone’s location data:** The RPi nodes are not equipped with GPS sensors. However, you can either develop a simple algorithm to generate the drone’s real-time location based on the packet source and destination, along with the UAV’s speed, or you may use publicly available open-source datasets that provide drone location data. Such datasets can be found on platforms like Kaggle, GitHub, and Hugging Face (e.g., [1](https://www.kaggle.com/datasets/ziya07/uav-coordination-dataset), [2](https://github.com/uavdelievery/Dataset?tab=readme-ov-file), [3](https://www.kaggle.com/datasets/ziya07/uav-autonomous-navigation-dataset), etc.).
-
-
-We emphasize once again that the above features are **only examples** meant to illustrate the scope and possible direction of the project. You are encouraged to develop **your own ideas**, explore creative alternatives, and propose new features that align with your system concept or introduce novel features.  
-
-
-
-[Theme 2025](theme-2025.html)
+[Theme 2026](theme-2026.html)
 
 
 # Hints

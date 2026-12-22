@@ -70,6 +70,12 @@ You are therefore also the product owner, and have to decide which product to bu
 Since you are the product owner, we choose a domain where you have some insights, so that you can answer the most important questions on your own and judge which features to implement and how they make sense.
 
 
+## Use of AI for Programming
+
+A limited use of AI is permitted. The exact rules and the motivation why we imposed the limits, are described on the page about using AI.
+
+
+
 
 # Deliveries
 

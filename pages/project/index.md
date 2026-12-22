@@ -74,6 +74,12 @@ Since you are the product owner, we choose a domain where you have some insights
 
 A limited use of AI is permitted. The exact rules and the motivation why we imposed the limits, are described on the page about using AI.
 
+---
+type: link
+title: About Using AI in the course
+icon: link-45deg
+link: https://ttm4115.iik.ntnu.no/project/about-using-ai.html
+---
 
 
 

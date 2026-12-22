@@ -21,6 +21,8 @@ The portfolio contains the following elements:
 
 * Each student works individually on a reflective essay, which is part of the portfolio.
 
+* The results of the individual form of the Readiness Assurance Tests (RATs) about the Units 2 until 9 are also part of the portfolio. The RATs should be usually filled directly in the Monday slots when they are due, but they can also be done in later Monday meetings if a student cannot participate due to illness or other valid reasons.
+
 The language for all material is English. 
 
 
@@ -29,7 +31,7 @@ The language for all material is English.
 
 The following items are a compulsory prerequisite to hand in the portfolio:
 
-* The Readiness Assurance Tests (RATs) for each learning unit. It is highly recommended to participate in the RATs as they are given throughout the semester, in their individual and team form. If a student cannot participate due to illness or other valid reasons, the RATs can be done later. 
+* The team form of the Readiness Assurance Tests (RATs) for each learning unit. It is highly recommended to participate in the RATs as they are given throughout the semester. However, like with the individual tests, RATs can be done later if a student cannot participate in a Monday slot due to valid reasons. 
 
 * Participation in the team activities with corresponding weekly deliveries is compulsory.
 
@@ -38,7 +40,11 @@ The following items are a compulsory prerequisite to hand in the portfolio:
 * The delivery of the system specification in their first two versions is compulsory. 
 
 The language for all material is English. 
- 
+
+
+## Use of AI in Programming or for Writing the Reflective Essays
+
+The use of AI tools is not generally prohibited but must only be used in limited form. A detailed description is provided on the page about using AI.
 
 ## Specific Criteria
 

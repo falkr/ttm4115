@@ -46,6 +46,14 @@ The language for all material is English.
 
 The use of AI tools is not generally prohibited but must only be used in limited form. A detailed description is provided on the page about using AI.
 
+---
+type: link
+title: About Using AI in the course
+icon: link-45deg
+link: https://ttm4115.iik.ntnu.no/project/about-using-ai.html
+---
+
+
 ## Specific Criteria
 
 For all deliveries, we will define tables for the criteria, also called [rubrics](https://en.wikipedia.org/wiki/Rubric_(academic)).

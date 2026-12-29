@@ -39,14 +39,14 @@ You get 20 minutes to answer the test individually.
 The questions are not particularly difficult, and directly related to the preparation material. 
 Some questions may still feel a bit tricky, since we want you to select the _best_ answer.
 
-* The scores of your RAT **do not count towards your final grade**. 
-* This means you can completely focus on understanding the answers and getting feedback on your state of preparedness for the unit.
+* From Unit 2 on, the scores of your RAT **count for your final grade**. 
 * **It is mandatory to submit all RATs.** If you cannot participate on a Monday, you can do the RAT later. (In this case, you only do the individual RAT, not the team-RAT explained next.) 
 
 
 ## Phase 3: Team RAT
 
 After the first 20 minutes with the individual RAT, you get the same test again, but this time you solve it in your team.
+In contrast to the individual RAT, the team RAT **does not count for your final grade**. 
 At the beginning, get the team-RAT, and find the assigned place in the auditorium for your team.
 Together with your team-RAT you receive an attached scratch card.
 You need to discuss with your team members and agree on a common answer.

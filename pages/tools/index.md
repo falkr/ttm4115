@@ -1,6 +1,6 @@
 # Tools
 
-We use a lot of tools, but they all have their specific purpose. 
+We use a lot of tools, but try to reduce the necessary number during the course. Ideally would be if we can restrict us to this webpage, Canvas, and Zoom. However, we have to check out if Canvas provides enough opportunities to avoid Teams. We will inform you throughout the course and update this page accordingly.  
 
 
 ---
@@ -11,18 +11,17 @@ format: html
 ---
 
 
-* Announcements are always done via Blackboard and accessible there. (They are also forwarded by email.) 
+* Announcements are always done via Canvas and will be accessible there. (They are also forwarded by email.) 
 * All learning material is available directly from this website, so you can access it anytime and anywhere without logging in. 
-* Feel free to ask private questions via Teams chat (also email), but ask questions that are interesting to everyone on the Discussion Forum, so that all can read the answer. (If you ask the teachers or student assistants via email something that belongs into a public discussion, they may ask you to ask that question there once again.) 
-* Deliveries such as the reports are done via Blackboard, where you also receive an announcement for the deliveries.
+* Deliveries such as the reports are done via Canvas, where you also receive an announcement for the deliveries.
 * For the online lectures, we use Zoom. The meeting details are available as announcement or note on Blackboard. 
-* Microsoft Teams we use for document sharing, collaboration within your teams and contact with the teaching assistants. 
+* Microsoft Teams we use for document sharing, collaboration within your teams and contact with the teaching assistants. Feel free to ask private questions via the Teams chat of your Team (also email), but ask questions on the general Teams chat, so that all can read the answer. (If you ask the teachers or student assistants via email something that belongs into a public discussion, they may ask you to ask that question there once again.)
 
 
-## Make Sure You are on Blackboard
+## Make Sure You are on Canvas
 
-Most students are registered automatically on Blackboard, so that TTM4115 comes up in your list of courses. 
-If you are not registered, please send a mail to amirhost@ntnu.no .
+Most students are registered automatically on Canvas, so that TTM4115 comes up in your list of courses. 
+If you are not registered, please send a mail to herrmann@ntnu.no .
 
 
 ## Zoom
@@ -39,4 +38,4 @@ For many aspects of collaboration, we are going to use Microsoft Teams in this c
 * Install it on your mobile devices (Android or iOS), too.
 * Select *Join or create a team*
 * Select *Join a team with a code*
-* You can find the team code in the information section in Blackboard.
+* You can find the team code in the information section in Canvas.

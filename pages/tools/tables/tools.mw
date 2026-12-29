@@ -2,20 +2,17 @@
 |-
 ! 
 ! Canvas
-! Forum
 ! Zoom
 ! Teams
 ! Website
 |-
 ! Announcements
 | <i class="bi-circle-fill"></i>
+| <i class="bi-circle"></i>
 | <i class="bi-circle-fill"></i>
-| <i class="bi-circle"></i>
-| <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
 |-
 ! Learning Material
-| <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
@@ -23,16 +20,14 @@
 |-
 ! Private Questions
 | <i class="bi-circle"></i>
-| <i class="bi-circle-fill"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle-fill"></i>
 | <i class="bi-circle"></i>
 |-
 ! Public Questions
 | <i class="bi-circle"></i>
+| <i class="bi-circle"></i>
 | <i class="bi-circle-fill"></i>
-| <i class="bi-circle"></i>
-| <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
 |-
 ! Deliveries
@@ -40,31 +35,26 @@
 | <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
-| <i class="bi-circle"></i>
 |-
 ! Online Lectures
-| <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle-fill"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
 |-
 ! Contact with Teaching Assistants
-| <i class="bi-circle"></i>
 | <i class="bi-circle-fill"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle-fill"></i>
 | <i class="bi-circle"></i>
 |-
 ! Contact among Students
-| <i class="bi-circle"></i>
 | <i class="bi-circle-fill"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle-fill"></i>
 | <i class="bi-circle"></i>
 |-
 ! Document Collaboration
-| <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle"></i>
 | <i class="bi-circle-fill"></i>
